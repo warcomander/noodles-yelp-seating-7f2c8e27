@@ -1,4 +1,8 @@
-"""One-line Yelp review from a packet of instant noodles."""
+"""One-line Yelp review from a packet of instant noodles.
+
+The packet narrates in first person: promoted to the family table
+while the ex is exiled to table 9, two stars for the seating chart.
+"""
 
 import os
 
